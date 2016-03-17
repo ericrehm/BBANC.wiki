@@ -14,6 +14,7 @@
 * Kevin Heaney, [OASIS](http://www.oasislex.com), Fairfax Station, VA
 * Garry Heard, [DRDC - Atlantic](http://www.drdc-rddc.gc.ca/en/research-centres.page), Dartmouth, NS
 * [Craig Lee](http://www.apl.washington.edu/people/profile.php?last=lee&first=craig), Applied Physics Laboratory / UW, Seattle, WA
+* [Eric Rehm](http://www.takuvik.ulaval.ca/team/eric_rehm.php), Takuvik, Université Laval / CNRS, Québec, QC
 
 ## Collaborators
 * [Marcel Babin](http://www.cerc-arctic.ulaval.ca/team/marcel_babin.php), Takuvik, University Laval / CNRS, Québec, QC
