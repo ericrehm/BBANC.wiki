@@ -6,7 +6,8 @@
 * [Status Report 2016-02-16](https://drive.google.com/file/d/0B-pIIWvfi8W1ZTJhZHJKVmZLTTg/view?usp=sharing)
 
 ## Presentations
+* [ArcticNet Annual Science Meeting](https://drive.google.com/file/d/0B-pIIWvfi8W1YVpCVGM5Q2xMdlU/view?usp=sharing), December 2015
 
 ## Posters
-* [ArcticNet Annual Science Meeting, December 2015](https://drive.google.com/file/d/0B-pIIWvfi8W1YVpCVGM5Q2xMdlU/view?usp=sharing)
+* [Simulating Underwater Acoustic Propagation in an Ice-Covered Baffin Bay](https://drive.google.com/file/d/0B-pIIWvfi8W1NGNVTF9vbHE2UXc/view?usp=sharing), December 2015
 
