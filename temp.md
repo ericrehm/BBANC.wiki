@@ -1,0 +1,21 @@
+# Featured Content
+* Poster: [Simulating Underwater Acoustic Propagation in an Ice-Covered Baffin Bay](Simulating Underwater Acoustic Propagation in an Ice-Covered Baffin Bay), ArcticNet ASM, December 2015
+* Status Report: [Weston Foundation 2016-02-16](https://drive.google.com/file/d/0B-pIIWvfi8W1ZTJhZHJKVmZLTTg/view?usp=sharing)
+
+
+# [Project Documents](Project Documents)
+
+# Project Elements
+
+## Environmental Data: Hydrographic, Soundspeed, Ice (Eric Rehm, David Fissel)
+
+## Acoustic Modelling (Kevin Heaney)
+
+## Ambient Noise and Marine Mammals  (Scott Carr)
+
+## Navigation  (Lee Freitag)
+
+## ANCHOR Study (Craig Lee)
+
+## Thermometry / Tomography  (Brian Dushaw)
+
