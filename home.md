@@ -17,7 +17,8 @@
 
 ## Navigation  (Lee Freitag)
 
-## ANCHOR Study (Craig Lee)
+## [ANCHOR Report](http://anchor.apl.washington.edu/) (Craig Lee)
 
 ## Thermometry / Tomography  (Brian Dushaw)
 
+## [Baffin Bay Observing System](http://www.theglobeandmail.com/news/national/arctic-researchers-propose-plan-to-monitor-baffin-bay/article28751737/) (BBOS)
