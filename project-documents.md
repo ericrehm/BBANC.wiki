@@ -3,7 +3,9 @@
 * Status Report: [Weston Foundation 2016-02-16](https://drive.google.com/file/d/0B-pIIWvfi8W1ZTJhZHJKVmZLTTg/view?usp=sharing)
 
 
-## [Project Documents](slug1)
+# [Project Documents](Project Documents)
+
+# Project Elements
 
 ## Environmental Data: Hydrographic, Soundspeed, Ice (Eric Rehm, David Fissel)
 
