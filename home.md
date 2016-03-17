@@ -17,22 +17,18 @@ We draw inspiration from, and collaborate with, the authors of [2008 ANCHOR Work
 
 # Project Elements
 
-## [Acoustic Modelling](acoustic-modelling) (Kevin Heaney)
+ ## [Acoustic Modelling](acoustic-modelling) (Kevin Heaney)
 
-## [Acoustic Thermometry / Tomography](tomography)  (Brian Dushaw)
+ ## [Acoustic Thermometry / Tomography](tomography)  (Brian Dushaw)
 
-## [Ambient Noise and Marine Mammals](ambient-noise-mammals)  (Scott Carr)
+ ## [Ambient Noise and Marine Mammals](ambient-noise-mammals)  (Scott Carr)
 
-## [ANCHOR Report](http://anchor.apl.washington.edu/) (Craig Lee)
+ ## [ANCHOR Report](http://anchor.apl.washington.edu/) (Craig Lee)
 
-## [AUV Navigation and Communication](navigation-communication)  (Lee Freitag, Garry Heard)
+ ## [AUV Navigation and Communication](navigation-communication)  (Lee Freitag, Garry Heard)
 
-## [Baffin Bay Observing System](http://www.theglobeandmail.com/news/national/arctic-researchers-propose-plan-to-monitor-baffin-bay/article28751737/) (BBOS)
+ ## [Baffin Bay Observing System](http://www.theglobeandmail.com/news/national/arctic-researchers-propose-plan-to-monitor-baffin-bay/article28751737/) (BBOS)
 
-## [Environmental Data: Hydrographic, Bathymetry, Ice](environmental) (Eric Rehm, Jim Hamilton, David Fissel)
+ ## [Environmental Data: Hydrographic, Bathymetry, Ice](environmental) (Eric Rehm, Jim Hamilton, David Fissel)
 
-## [Synthesis](synthesis)
-
-
-
-
+ ## [Synthesis](synthesis)
