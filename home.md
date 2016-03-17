@@ -7,7 +7,7 @@
 
 # Project Elements
 
-## Environmental Data: Hydrographic, Soundspeed, Ice (Eric Rehm, David Fissel)
+## Environmental Data: Hydrographic, Bathymetry, Ice (Eric Rehm, Jim Hamilton, David Fissel)
 
 ## Acoustic Modelling (Kevin Heaney)
 
