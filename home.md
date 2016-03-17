@@ -9,17 +9,17 @@
 
 # Project Elements
 
-## Acoustic Modelling (Kevin Heaney)
+## Acoustic Modelling(acoustic-modelling) (Kevin Heaney)
 
-## Ambient Noise and Marine Mammals  (Scott Carr)
+## Ambient Noise and Marine Mammals(ambient-noise-mammals)  (Scott Carr)
 
 ## [ANCHOR Report](http://anchor.apl.washington.edu/) (Craig Lee)
+
+## AUV Navigation and Communication(navigation-communication)  (Lee Freitag, Garry Heard)
 
 ## [Baffin Bay Observing System](http://www.theglobeandmail.com/news/national/arctic-researchers-propose-plan-to-monitor-baffin-bay/article28751737/) (BBOS)
 
 ## Environmental Data: Hydrographic, Bathymetry, Ice (Eric Rehm, Jim Hamilton, David Fissel)
 
-## Navigation  (Lee Freitag)
-
-## Thermometry / Tomography  (Brian Dushaw)
+## Thermometry / Tomography(tomography)  (Brian Dushaw)
 
