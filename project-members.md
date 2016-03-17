@@ -18,7 +18,7 @@
 
 ## Collaborators
 * [Marcel Babin](http://www.cerc-arctic.ulaval.ca/team/marcel_babin.php), Takuvik, University Laval / CNRS, Québec, QC
-* [Ralph Bachmeyer](http://www.engr.mun.ca/~bachmayer/Homepage/Welcome.html), Autonomous Ocean Systems Laboratory (AOSL), Memorial University, St. Johns, NL
+* [Ralph Bachmeyer](http://www.engr.mun.ca/~bachmayer/Homepage/Welcome.html), AOSL, Memorial University, St. Johns, NL
 * Leif Bjørnø, [In Memoriam Leif Bjorno](http://2015-icu-metz.gatech.edu/in-momoriam-leif-bjorno.html)
 * [Stan Dosso](http://web.uvic.ca/acoustic/dosso.html), University of Victoria, Victoria, BC
 * [Jim Hamilton](http://www.bio.gc.ca/index-en.php), Bedford Institute of Oceanography
