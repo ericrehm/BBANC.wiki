@@ -3,7 +3,7 @@
 * Status Report: [Weston Foundation 2016-02-16](https://drive.google.com/file/d/0B-pIIWvfi8W1ZTJhZHJKVmZLTTg/view?usp=sharing)
 * [Baffin Bay Observing System](http://www.theglobeandmail.com/news/national/arctic-researchers-propose-plan-to-monitor-baffin-bay/article28751737/) (BBOS)
 * Transmission Loss at 250 Hz
-![<img src="images/OASIS/run3_TL_250Hz.png" alt="run3_TL_250Hz" width="200px"/>](images/OASIS/run3_TL_250Hz.png)
+[<img src="images/OASIS/run3_TL_250Hz.png" alt="run3_TL_250Hz" width="200px"/>](images/OASIS/run3_TL_250Hz.png)
 
 # [Project Documents](project-documents)
 
