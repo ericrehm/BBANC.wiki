@@ -22,7 +22,7 @@
 * Leif Bjørnø, [In Memoriam Leif Bjorno](http://2015-icu-metz.gatech.edu/in-momoriam-leif-bjorno.html)
 * [Stan Dosso](http://web.uvic.ca/acoustic/dosso.html), University of Victoria, Victoria, BC
 * [Jim Hamilton](http://www.bio.gc.ca/index-en.php), Bedford Institute of Oceanography
-* [Bruce Howe](http://www.ore.hawaii.edu/OE/ore_howe.htm), ORE, University of Hawaii
+* [Bruce Howe](http://www.ore.hawaii.edu/OE/ore_howe.htm), ORE, University of Hawaii, Honolulu, HI
 * [Sue Moore](http://www.pmel.noaa.gov/scientist/dr-sue-moore), NOAA Pacific Environmental Marine Laboratory, Seattle, WA
 * [Peter N. Mikhalevsky](https://www.researchgate.net/profile/Peter_Mikhalevsky), Leidos, Inc., Arlington, VA
 * [Andrey Morozov](http://www.whoi.edu/profile.do?id=amorozov), WHOI, [Teledyne Webb Research](http://www.webbresearch.com/swept.aspx), W. Falmouth, MA
