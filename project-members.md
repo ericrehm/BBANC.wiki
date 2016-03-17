@@ -1,4 +1,4 @@
-# Project Members
+# Collaborators
 
 ## Project Leader
 * [Eric Rehm](http://www.takuvik.ulaval.ca/team/eric_rehm.php), Takuvik, Université Laval / CNRS, Québec, QC
@@ -15,6 +15,6 @@
 ## Interested Parties
 * [Marcel Babin](http://www.cerc-arctic.ulaval.ca/team/marcel_babin.php), Takuvik, University Laval / CNRS, Québec, QC
 * [Søren Rysgaard](http://umanitoba.ca/faculties/environment/departments/ceos/people/srysgaard.html), University of Mantiboa, Winnipeg, MB
-* Peter N. Mikhalevsky, Leidos, Inc., Arlington,VA
+* Peter N. Mikhalevsky, Leidos, Inc., Arlington, VA
 * [Andrey Morozov](http://www.whoi.edu/profile.do?id=amorozov), WHOI, [Teledyne Webb Research](http://www.webbresearch.com/swept.aspx), W. Falmouth, MA
 * [Peter Worcester](https://scripps.ucsd.edu/profiles/pworcester), Scripps, La Jolla, CA
