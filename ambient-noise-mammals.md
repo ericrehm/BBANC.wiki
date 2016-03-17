@@ -1,4 +1,4 @@
-# Ambient Noise and Marine Mammals
+# Ambient Noise and Marine Mammals in Baffin Bay
 
 ## Literature
 1. Austin, M., G. Warner, and A. McCrodan (2012), Appendix D - Acoustics Technical ReportRep., JASCO Applied Sciences.
