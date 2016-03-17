@@ -23,7 +23,7 @@
 
 ## [Environmental Data: Hydrographic, Bathymetry, Ice](environmental) (Eric Rehm, Jim Hamilton, David Fissel)
 
-## Synthesis(synthesis)
+## [Synthesis](synthesis)
 
 
 
