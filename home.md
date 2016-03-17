@@ -5,7 +5,7 @@
 * Transmission Loss at 250 Hz  
 ![run3_TL_25Hz.png](images/OASIS/run3_TL_25Hz.png)
 
-<img src="images/OASIS/run3_TL_25Hz.png" alt="Drawing" style="width: 100px;"/>
+<img src="images/OASIS/run3_TL_25Hz.png" alt="Drawing" width="100px"/>
 
 # [Project Documents](project-documents)
 
